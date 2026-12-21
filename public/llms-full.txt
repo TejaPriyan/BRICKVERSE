@@ -2,7 +2,7 @@
 
 BRICKVERSE is a free, open-source 3D toy-brick open world game playable directly in modern web browsers using WebGL, Vite 8, and Three.js `0.188.0`. All geometry is procedurally constructed in code using beveled `RoundedBoxGeometry` ABS brick primitives with no external 3D asset downloads required.
 
-- Canonical URL: https://brickverse.vercel.app/
+- Canonical URL: https://brickverse-three.vercel.app/
 - Source Code: https://github.com/TejaPriyan/BRICKVERSE
 - Author: TejaPriyan
 - License: MIT

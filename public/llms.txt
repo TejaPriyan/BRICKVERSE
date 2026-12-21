@@ -2,7 +2,7 @@
 
 > BRICKVERSE is a free, original 3D toy-brick open world browser game built with Vite 8 and Three.js (0.188.0) featuring beveled RoundedBoxGeometry ABS bricks, 36 Mega Build Workshop models, step-by-step Free Build Kit Mode, URL-shareable build codes, 6 modular puzzles, Grand Prix racing with ghost replay, and playable open-world rides.
 
-- Play URL: https://brickverse.vercel.app/
+- Play URL: https://brickverse-three.vercel.app/
 - Source Repository: https://github.com/TejaPriyan/BRICKVERSE
 - Author: TejaPriyan
 - License: MIT
@@ -48,4 +48,4 @@
 Supercar, Castle, Spaceship, Giant Robot, Prop Plane, Helicopter, Dragon, Pirate Ship, Express Train, Lighthouse, Moon Rocket, Space Station, Grand Castle (1,200+ pcs), Mega Skyscraper (1,400+ pcs), Mega Metropolis (100k+ instanced bricks), and the Brick Crown finale.
 
 ## Full Reference
-- Extended documentation and FAQ: [llms-full.txt](https://brickverse.vercel.app/llms-full.txt)
+- Extended documentation and FAQ: [llms-full.txt](https://brickverse-three.vercel.app/llms-full.txt)

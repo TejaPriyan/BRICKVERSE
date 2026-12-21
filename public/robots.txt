@@ -33,4 +33,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://brickverse.vercel.app/sitemap.xml
+Sitemap: https://brickverse-three.vercel.app/sitemap.xml

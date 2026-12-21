@@ -10,7 +10,7 @@
 Original 3D toy-brick open world browser game built with **Vite 8** and **Three.js (`0.188.0`)**, featuring beveled `RoundedBoxGeometry` ABS bricks, 36 Mega Build Workshop models, step-by-step Free Build Kit Mode, URL-shareable build codes, 6 modular puzzles, Grand Prix ghost racing, and playable open-world rides.
 
 - **Repository**: https://github.com/TejaPriyan/BRICKVERSE
-- **Target Live URL**: https://brickverse.vercel.app/ *(Vercel deployment pending sign-in)*
+- **Live URL**: https://brickverse-three.vercel.app/
 - **AI / Search Index**: [`public/llms.txt`](public/llms.txt) · [`public/llms-full.txt`](public/llms-full.txt) · [`public/sitemap.xml`](public/sitemap.xml)
 
 ## Quick Start
