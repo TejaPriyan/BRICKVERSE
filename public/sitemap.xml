@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://brickverse.vercel.app/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://brickverse.vercel.app/og-image.png</image:loc>
+      <image:title>BRICKVERSE — 3D Toy-Brick Open World Game</image:title>
+      <image:caption>Free browser-based 3D toy-brick open world with 36 Workshop models, Free Build Kit Mode, 6 puzzles, racing, and playable rides.</image:caption>
+    </image:image>
+  </url>
+</urlset>

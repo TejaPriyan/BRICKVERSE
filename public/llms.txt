@@ -1,0 +1,51 @@
+# BRICKVERSE
+
+> BRICKVERSE is a free, original 3D toy-brick open world browser game built with Vite 8 and Three.js (0.188.0) featuring beveled RoundedBoxGeometry ABS bricks, 36 Mega Build Workshop models, step-by-step Free Build Kit Mode, URL-shareable build codes, 6 modular puzzles, Grand Prix racing with ghost replay, and playable open-world rides.
+
+- Play URL: https://brickverse.vercel.app/
+- Source Repository: https://github.com/TejaPriyan/BRICKVERSE
+- Author: TejaPriyan
+- License: MIT
+- Platform: Modern desktop and mobile web browsers (WebGL, no downloads, no account required)
+- Cost: Free
+
+## Core Modes & Features
+- **Hub Island & Story Mode**: Restore the 6 jewels of *The Brick Crown* across Brix, Builder Bo, Puzzle Pip, Racer Rae, Neon Nina, and Mayor Max.
+- **Free Build Yard & Kit Mode**: Height-aware 3D sandbox with live ghost snap preview, red erase highlight, 13 piece types, 12 colors, 3 save slots, JSON export/import, Tower Physics Test, and **6 step-by-step ghost-slot Instruction Booklet Kits** (Mini Eiffel Tower, Mini Taj Mahal, Mini Brick Man, Cozy Cottage Kit, Castle Keep Kit, Launch Rocket Kit).
+- **Shareable Build Codes**: Encode and decode Free Build creations into compact `#build=...` URL links with zero backend required.
+- **Puzzle Park (6 Modular Puzzles)**: Blueprint Master (8 patterns), Missing Brick, Brick Sorter (1/2/3 hotkeys + animated conveyor), Bridge Builder (5 levels), Shape Challenge (6 levels), and Tower Stacker (3D timing game).
+- **Memory Garden**: Simon-style brick memory game with combos, sequence replay, and difficulty levels.
+- **Grand Prix Racing & Neon Bay**: Frame-rate independent physics, 3-2-1-GO countdown, checkpoint gates, Personal Best (PB) Ghost Car Replay with live distance split, boost pads, ramps, rivals, Supercar/Kart/Monster Truck styles, horn (H), headlights/brake lights, taxi missions, and mobile virtual thumbstick.
+- **Playable Open-World Rides**: Drive the Express Train around the monorail loop, sail the Pirate Ship around ocean islands, or fly the Prop Plane through 10 golden sky rings.
+- **3rd-Person Minifig & 1st-Person Explorer**: Toggle between customized animated brick avatar (3rd-person) and 1st-person camera with `C`, Free-Fly with `V`, coyote time & jump buffer, optional pointer-lock (`P`), and Mega Build interiors.
+- **Museum District & Trophy Room**: Permanently display 4 Workshop models on pedestals, inspect 10 trophies matching all 10 missions, 8 achievements, Brick Crown pedestal, and live rotating custom minifig avatar.
+- **Photo Studio, Weather & Settings**: HUD-free photo studio with FOV slider and 4 filters, Clear/Golden/Rain/Snow weather, Auto/Day/Sunset/Night lighting, Daily Challenges, Stats tab, and an Unlock All Sets showcase toggle.
+
+## Mega Build Workshop (36 Pure-Brick Models)
+### 20 Ultra-Flagship Collector Sets
+1. Eiffel Tower (51u tall)
+2. Great Wall of China (3 towers)
+3. Brick Man Statue
+4. Modular Café Bldg (3 floors)
+5. Taj Mahal
+6. Roman Colosseum
+7. Statue of Liberty (47u tall)
+8. Big Ben & Parliament
+9. Himeji Pagoda (5 stories)
+10. Tower Bridge (animated)
+11. RMS Titanic (56u ship)
+12. Grand Ferris Wheel (animated)
+13. Pyramid & Sphinx
+14. Cliffside Villa
+15. Greek Parthenon
+16. T-Rex Museum Hall
+17. Roller Coaster Park (animated)
+18. Saturn V Gantry (51u pad)
+19. Venice Grand Canal
+20. Star Freighter Bay
+
+### 15 Classic Models + Story Finale
+Supercar, Castle, Spaceship, Giant Robot, Prop Plane, Helicopter, Dragon, Pirate Ship, Express Train, Lighthouse, Moon Rocket, Space Station, Grand Castle (1,200+ pcs), Mega Skyscraper (1,400+ pcs), Mega Metropolis (100k+ instanced bricks), and the Brick Crown finale.
+
+## Full Reference
+- Extended documentation and FAQ: [llms-full.txt](https://brickverse.vercel.app/llms-full.txt)

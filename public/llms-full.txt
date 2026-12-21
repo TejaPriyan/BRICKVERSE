@@ -1,0 +1,48 @@
+# BRICKVERSE — Full Reference & FAQ (llms-full.txt)
+
+BRICKVERSE is a free, open-source 3D toy-brick open world game playable directly in modern web browsers using WebGL, Vite 8, and Three.js `0.188.0`. All geometry is procedurally constructed in code using beveled `RoundedBoxGeometry` ABS brick primitives with no external 3D asset downloads required.
+
+- Canonical URL: https://brickverse.vercel.app/
+- Source Code: https://github.com/TejaPriyan/BRICKVERSE
+- Author: TejaPriyan
+- License: MIT
+- Tech Stack: HTML5, CSS3, ES Modules, Vite 8.4+, Three.js 0.188.0, Web Audio API, LocalStorage
+
+## Controls Summary
+- **Mouse / Touch**: Drag to orbit, scroll/pinch to zoom, tap buildings and characters to interact.
+- **Keyboard Movement**: `WASD` or Arrow keys to move/drive, `Space` to jump, `C` to toggle 3rd-Person Minifig / 1st-Person Explorer, `V` to toggle Free-Fly, `E` to interact, `P` for optional pointer lock.
+- **Vehicle Controls**: `H` for horn, `Shift` / nitro boost where available, mobile virtual thumbstick automatically shown on touch controls / driving / explore modes.
+- **Free Build Yard**: `G` to toggle grid snapping, click to place bricks in height-aware slots, erase highlight mode, Undo/Redo, 3 local save slots, JSON import/export, and `#build=...` share URL links.
+- **Brick Sorter Puzzle**: `1`, `2`, `3` hotkeys to sort moving conveyor bricks into color bins.
+- **Help**: Press `?` anywhere in the game for the shortcut overlay.
+
+## Complete Feature Matrix
+- **36 Mega Build Workshop Models**: 20 Ultra-Flagship pure-brick collector sets (Eiffel Tower, Great Wall of China, Brick Man Statue, Modular Café Bldg, Taj Mahal, Roman Colosseum, Statue of Liberty, Big Ben & Parliament, Himeji Pagoda, animated Tower Bridge, RMS Titanic, animated Grand Ferris Wheel, Pyramid & Sphinx, Cliffside Villa, Greek Parthenon, T-Rex Museum Hall, animated Roller Coaster Park, Saturn V Gantry, Venice Grand Canal, Star Freighter Bay), 15 classic vehicles/structures/creatures (including Space Station and 100k+ instanced Mega Metropolis), and the Brick Crown story finale.
+- **Workshop Interactive Tools**: Studio Showroom lighting, Skip Assembly, Exploded View, Interactive Build Guide slider, Body Colorizer, Walk Inside interiors, Museum District Island placement (4 permanent rotating pedestals), and Settings Unlock All Sets showcase toggle.
+- **Free Build Kit Mode (6 Kits)**: Mini Eiffel Tower, Mini Taj Mahal, Mini Brick Man, Cozy Cottage Kit, Castle Keep Kit, and Launch Rocket Kit — brick-by-brick snapping into glowing ghost slots like a real instruction booklet.
+- **6 Modular Puzzles**: Blueprint Master (8 patterns), Missing Brick, Brick Sorter, Bridge Builder (5 levels), Shape Challenge (6 levels), and Tower Stacker (3D timing stacker).
+- **Playable Open-World Rides**: Express Train monorail loop, Pirate Ship ocean sailing, and Prop Plane flight through 10 golden sky rings.
+- **Grand Prix Racing**: Frame-rate independent physics, 3-2-1-GO countdown, checkpoint gates, PB Ghost Car Replay with distance split, ramps, boost pads, rivals, 3 vehicle styles (Supercar, Kart, Monster Truck), and Neon Bay taxi fares.
+- **Customization & Replayability**: Story Mode (6 jewels, 10 missions, 10 trophies, 8 achievements), Daily Challenges, Stats tab, Minifig Customizer, Photo Studio (FOV slider + 4 filters), Weather (Clear, Golden, Rain, Snow), and Time-of-Day lighting (Auto, Day, Sunset, Night).
+
+## Frequently Asked Questions (FAQ)
+### What is BRICKVERSE?
+BRICKVERSE is a free browser-based 3D toy-brick open world game featuring sandbox building, step-by-step Instruction Booklet kits, 6 puzzles, Grand Prix racing, playable rides (train, pirate ship, prop plane), and a Mega Build Workshop with 36 pure-brick models.
+
+### Does BRICKVERSE require a download, sign-up, or payment?
+No. BRICKVERSE is completely free, open-source (MIT license), requires no account or login, and runs directly in any modern WebGL-enabled desktop or mobile browser. Progress saves automatically in your browser's localStorage.
+
+### How do I share my Free Build creation with friends?
+In the Free Build Yard, generate a Shareable Build Code link. BRICKVERSE encodes your brick layout into a compact `#build=...` URL fragment that friends can open directly in their browser with no server required.
+
+### How does Instruction Booklet Kit Mode work?
+Open Free Build Yard and select any of the 6 Kits (Mini Eiffel Tower, Mini Taj Mahal, Mini Brick Man, Cozy Cottage Kit, Castle Keep Kit, or Launch Rocket Kit). Glowing ghost slots guide you brick-by-brick until the model is complete.
+
+### Can I view the 20 Ultra-Flagship sets without grinding all missions?
+Yes. Open Settings and enable the **Unlock All Sets** showcase toggle to immediately explore all 36 Mega Build Workshop models, including the Eiffel Tower, Taj Mahal, Colosseum, RMS Titanic, animated Tower Bridge, animated Grand Ferris Wheel, animated Roller Coaster Park, and Mega Metropolis.
+
+### Does BRICKVERSE support mobile and touchscreens?
+Yes. BRICKVERSE features responsive layouts, touch orbit/zoom controls, and a smooth on-screen virtual thumbstick for driving vehicles, riding the train/ship/plane, and walking in 3rd-person or 1st-person explorer modes.
+
+### What technology powers BRICKVERSE?
+BRICKVERSE is built with Vite 8 (`^8.4.4`) and Three.js (`^0.188.0`) using beveled `RoundedBoxGeometry` ABS brick geometry, modern Three.js color management and shadow mapping, ES modules, and synthesized Web Audio sound effects.

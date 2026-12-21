@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build & Verify Static Assets
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Verify SEO, AEO & PWA outputs
+        run: |
+          for f in index.html robots.txt sitemap.xml llms.txt llms-full.txt manifest.webmanifest favicon.svg og-image.png icon-192.png icon-512.png apple-touch-icon.png; do
+            test -s "dist/$f" || { echo "Missing or empty dist/$f"; exit 1; }
+          done
+          echo "All dist/ outputs verified."
+
+      - name: Validate JSON-LD structured data
+        run: |
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("dist/index.html", "utf8");
+            const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+            if (!match) throw new Error("Missing JSON-LD script in dist/index.html");
+            const parsed = JSON.parse(match[1]);
+            if (!Array.isArray(parsed["@graph"]) || parsed["@graph"].length < 4) {
+              throw new Error("Expected @graph with at least 4 schema entities");
+            }
+            console.log("JSON-LD valid:", parsed["@graph"].map(n => n["@type"]).join(", "));
+          '

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BRICKVERSE">
+  <rect width="64" height="64" rx="14" fill="#0d1b3d"/>
+  <rect x="14" y="13" width="15" height="12" rx="3" fill="#d32f2f"/>
+  <rect x="16" y="14" width="11" height="4" rx="2" fill="#ff8a80"/>
+  <rect x="35" y="13" width="15" height="12" rx="3" fill="#d32f2f"/>
+  <rect x="37" y="14" width="11" height="4" rx="2" fill="#ff8a80"/>
+  <rect x="7" y="22" width="50" height="31" rx="6" fill="#e53935"/>
+  <rect x="9" y="24" width="46" height="7" rx="3" fill="#ef5350"/>
+  <rect x="9" y="45" width="46" height="6" rx="3" fill="#b71c1c" opacity="0.65"/>
+</svg>
